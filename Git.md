@@ -10,7 +10,7 @@ Taken from their own website:
 
 Without it you won't be able to integrate into the team's workflow.
 
-[Git it!](https://git-scm.com/downloads).
+[Git it!](https://git-scm.com/downloads)
 
 ## Do I need to learn all those commands?
 
