@@ -10,23 +10,31 @@ Our code lives here.
 
 The top section shows our commits, 
 
-[[/images/screenshot1.png]]
+[[/images/code.png]]
+
+provides a way of clonning or downloading the repository,
+
+[[/images/clone.png]]
 
 and also lets you change between branches.
 
-[[/images/screenshot2.png]]
+[[/images/branches.png]]
 
 In Microsoft Visual Studio code you may visualize our branches and commits using the [Git History extension](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory).
 
 Once installed you may:
 
-* Use (CTRL + Shift + P) or (⌘ + Shift + P) to enter the command palette
+* Use (CTRL + Shift + P) or (⌘ + Shift + P) to enter the command palette. Enter the command: *_git log_*
 
-[[/images/screenshot3.png]]
+[[/images/gitlog_commandpalette.png]]
 
 * Or click the Git symbol at the top right of the Microsoft Visual Studio Code.
 
-[[/images/screenshot4.png]]
+[[/images/gitlog_icon.png]]
+
+A new tab will open letting yo see a visual representation of what's been pushed to the repository.
+
+[[/images/gitlog.png]]
 
 # Issues.
 
