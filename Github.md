@@ -1,4 +1,8 @@
-# Code
+# Before You Start.
+
+You'll need to [install Git](https://github.com/alvarobolanos/sl-team1/wiki/Git) on your computer.
+
+# Code.
 
 Our code lives here.
 
@@ -6,16 +10,16 @@ The top section shows our commits, and also lets you change between branches.
 
 In Microsoft Visual Studio code you may visualize our branches and commits using the [Git History extension](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory).
 
-# Issues
+# Issues.
 
-# Pull Request
+# Pull Request.
 
-# Projects
+# Projects.
 
-# Wiki
+# Wiki.
 
-# Security
+# Security.
 
-# Insights
+# Insights.
 
-# Settings
+# Settings.
