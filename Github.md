@@ -144,7 +144,7 @@ A new screen will open showing the available pull requests. You may take a look 
 
 > #### Pro Tip
 > Check out this link for [best practices for submitting a pull request.](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/)
-
+> Here's another resource on [how to do a Pull Request by GitHub.](https://help.github.com/en/articles/creating-a-pull-request)
 # Wiki.
 
 A place to jointly document our efforts. You may post in here documentation about the use of the tools as well as information on the page that you've developed that you deem worthy of documenting. Mostly though, remember that your code should be self documenting.
