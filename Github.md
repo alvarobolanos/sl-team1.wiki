@@ -74,11 +74,13 @@ To create one, click on the **_New Issue_** at the top right of the screen.
 [[/images/issue_create.png]]
 
 > ### Pro-Tips
-> * Give a short and descriptive title.
+> * Give a short and descriptive title and check that it's not a duplicate.
 > * Provide relevant information to the assignee in the description part.
+> * Follow the template that's been created if there is one.
 > * Assign the issue.
 > * Assign the issue to a project.
 > * No need to select a label or milestone yet.
+> * Here's a link to the [best practices when writting a issue description.](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f)
 
 The goal is to move the issues between the different columns as the work progresses within the project:
 
@@ -115,12 +117,52 @@ You can also keep up with the latest developments in the project by clicking the
 
 # Pull Request.
 
+## What is it?
+
+
+A Pull Request is a Git feature used to present changes made on independent branches (dev branch -or another- in our case) for review by collaborators before being merged into the main project (master branch in our case).
+
+## When to use it?
+
+As written in the Github quick guide pages:
+
+>You can open a Pull Request at any point during the development process: when you have little or no code but want to share some screenshots or general ideas, when you're stuck and need help or advice, or when you're ready for someone to review your work.
+
+[[/images/pullrequest_visual.png]]
+
+It starts a conversation where you can receive feedback and approval sought prior to merging to master.
+
+## How to use it?
+
+Select the pull request tab.
+
+[[/images/pullrequest.png]]
+
+A new screen will open showing the available pull requests. You may take a look at open pull requests by selecting them and studying the changes by looking at the split screen between. The left is the original code and the right will show the suggested changes. Often it might also be shown all in just one screen with code in green as the stuff that's added and red as the stuff that will be moved or replaced.
+
+... more visuals on this to come.
+
+> #### Pro Tip
+> Check out this link for [best practices for submitting a pull request.](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/)
+
 # Wiki.
 
 A place to jointly document our efforts. You may post in here documentation about the use of the tools as well as information on the page that you've developed that you deem worthy of documenting. Mostly though, remember that your code should be self documenting.
 
 # Security.
 
+Don't know much about this yet.
+
 # Insights.
 
+Looks great but cannot share much details yet. We need more activity in the repo!
+
 # Settings.
+
+Not really much to share here other than the fact that the security settings in our repo are set for:
+
+* There is a custom template for our issues.
+* Collaboration limited to our team members.
+* dev to be the default branch.
+* Push to master is not permitted.
+* Only changes approved through the **_Pull Request_** can be merged to master.
