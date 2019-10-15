@@ -8,9 +8,25 @@ Once you learn about Github, carry on to the [Microsoft Visual Studio Code secti
 
 Our code lives here.
 
-The top section shows our commits, and also lets you change between branches.
+The top section shows our commits, 
+
+[[/images/screenshot1.png]]
+
+and also lets you change between branches.
+
+[[/images/screenshot2.png]]
 
 In Microsoft Visual Studio code you may visualize our branches and commits using the [Git History extension](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory).
+
+Once installed you may:
+
+* Use (CTRL + Shift + P) or (⌘ + Shift + P) to enter the command palette
+
+[[/images/screenshot3.png]]
+
+* Or click the Git symbol at the top right of the Microsoft Visual Studio Code.
+
+[[/images/screenshot4.png]]
 
 # Issues.
 
