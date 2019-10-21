@@ -1,3 +1,9 @@
+# Meeting Dates
+
+| Next Meeting Date | Time | Discussion Points |
+| --- | --- | --- |
+| 10/23/2019 | 6:30 PM | Introductions, Answer Israel's Questions , Review work, Discuss CSS |
+
 # Decision Log
 
 | Date | Issue | Decision | Reasoning |
