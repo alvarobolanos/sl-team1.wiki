@@ -1,4 +1,4 @@
-# What is it and why should I get it?
+# What is Sass? Is it Needed?
 
 > Sass is the most mature, stable, and powerful professional grade CSS extension language in the world.
 
@@ -10,13 +10,13 @@ What's more, it keeps your CSS code organized and simply works better in coder's
 
 Here's a [quick peek at what Sass can do.](https://sass-lang.com/guide))
 
-# Getting Sassy
+# Getting Sassy.
 
 Here's the official guide on [how to install Sass in your operating system](https://sass-lang.com/install).
 
 > Pro tip: Even while running as administrator/sudo, I had some issues where the installer couldn't create a file. I remember having created it for it before re-running the installation. Make sure to look at what the terminal/power shell is telling you as the error logs are useful.
 
-# Get me started
+# Get Me Started.
 
 Here's a quick [Saass Reference Guide](https://sass-lang.com/guide)
 
@@ -45,6 +45,6 @@ Here's a look at the input and output, in our case the style.sass and the style.
 
 Great. Now we're cooking!
 
-# From CSS to Sass
+# From CSS To Sass.
 
 Here's a way to [turn those css files into Sass](https://css2sass.herokuapp.com/). We shouldn't need it unless you work on the css directly but I advise against it. **Please reach out to Alvaro if you really need to modify the CSS, I'm sure that we can accommodate your request by using Sass to keep the CSS organized.**
