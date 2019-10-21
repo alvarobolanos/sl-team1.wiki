@@ -14,6 +14,7 @@ Here's a [quick peek at what Sass can do.](https://sass-lang.com/guide))
 
 Here's the official guide on [how to install Sass in your operating system](https://sass-lang.com/install).
 
+> Pro tip: Even while running as administrator/sudo, I had some issues where the installer couldn't create a file. I remember having created it for it before re-running the installation. Make sure to look at what the terminal/power shell is telling you as the error logs are useful.
 
 # Get me started
 
@@ -41,3 +42,5 @@ Here's how I get Sass to watch my .sass file and turn it into .css:
 Here's a look at the input and output, in our case the style.sass and the style.css:
 
 [[images/sass_tocss.png]]
+
+Great. Now we're cooking!
