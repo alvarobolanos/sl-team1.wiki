@@ -40,8 +40,4 @@ Here's how I get Sass to watch my .sass file and turn it into .css:
 
 Here's a look at the input and output, in our case the style.sass and the style.css:
 
-<<<<<<< HEAD
 [[images/sass_tocss.png]]
-=======
-    [[images/sass_tocss.png]].
->>>>>>> 19d681a82cfda82f4a58da668afc384a37607360
