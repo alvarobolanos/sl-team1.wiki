@@ -10,4 +10,4 @@ We will be using the master branch as a sort of "backup". Basically we have a ma
 
 # Decisions Around Collaboration.
 
-We have agreed to not make changes to the css for the time being. We will work with the initial file that lives in the repository (10/21/2019). Surely on 10/23/2019 this would be bound to change once the structure of the pages is well defined.
+All decisions will be recorded on the [Decision Log.](https://github.com/alvarobolanos/sl-team1/wiki/Decisions)
