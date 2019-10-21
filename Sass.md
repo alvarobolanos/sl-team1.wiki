@@ -44,3 +44,7 @@ Here's a look at the input and output, in our case the style.sass and the style.
 [[images/sass_tocss.png]]
 
 Great. Now we're cooking!
+
+# From CSS to Sass
+
+Here's a way to [turn those css files into Sass](https://css2sass.herokuapp.com/). We shouldn't need it unless you work on the css directly but I advise against it. **Please reach out to Alvaro if you really need to modify the CSS, I'm sure that we can accommodate your request by using Sass to keep the CSS organized.**
