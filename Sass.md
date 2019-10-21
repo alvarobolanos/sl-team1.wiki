@@ -36,7 +36,7 @@ Here's how I get Sass to watch my .sass file and turn it into .css:
     The `--watch` flag will keep the program running and looking for changes in your `input.sass` to generate your `output.css`.
     [[images/sass_running.png]]
     Sass normally outputs any warnings or suggestions to erros that you may have that prevent it from compiling your css. If you know what you are doing and would like Sass to be quiet you may use the -q.
-    [images/sass_other.png]]  
+    [[images/sass_other.png]]  
 
 Here's a look at the input and output, in our case the style.sass and the style.css:
 
