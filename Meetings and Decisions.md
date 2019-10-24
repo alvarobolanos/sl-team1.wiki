@@ -2,8 +2,13 @@
 
 | Next Meeting Date | Time | Discussion Points |
 | --- | --- | --- |
-| 10/23/2019 | 6:30 PM | * Introductions, * Answer Israel's Questions, * Review work, * Discuss CSS |
-| 10/26/2019 | 3:30 PM | * Final Deadline for HTML. * Israel to suggest edits. * Bring ideas to work on CSS. How we will approach working on the CSS file as we might encounter conflicts when pushing to dev.|
+| 10/23/2019 | 6:30 PM | * Introductions
+* Answer Israel's Questions 
+* Review work 
+* Discuss CSS |
+| 10/26/2019 | 3:30 PM | * Final Deadline for HTML. 
+* Israel to suggest edits. 
+* Bring ideas to work on CSS. How we will approach working on the CSS file as we might encounter conflicts when pushing to dev.|
 
 # Decision Log
 
