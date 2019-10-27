@@ -6,7 +6,7 @@
 | 10/27/2019 | 3:30 PM | * Final Deadline for HTML. * Israel to suggest edits. * Bring ideas to work on CSS. How we will approach working on the CSS file as we might encounter conflicts when pushing to dev.|
 | 10/23/2019 | 6:30 PM | * Introductions * Answer Israel's Questions * Review work  * Discuss CSS |
 
-## Discussion Point(s)
+## Upcoming Discussion Point(s)
 * Ensuring our deliverable file is ready.
 * Each person to present their current status with the javascript work.
 * Javascript peer review an suggestions.
