@@ -7,9 +7,12 @@
 | 10/23/2019 | 6:30 PM | * Introductions * Answer Israel's Questions * Review work  * Discuss CSS |
 
 ## Upcoming Discussion Point(s)
+* Any discussion points to add?
 * Ensuring our deliverable file is ready.
 * Each person to present their current status with the javascript work.
 * Javascript peer review an suggestions.
+
+> Pro Tip: If you need to add something to the discussion points please let me know at the begining of the meeting.
 
 # Decision Log
 
