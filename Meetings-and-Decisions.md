@@ -10,7 +10,8 @@
 * Any discussion points to add?
 * Ensuring our deliverable file is ready.
 * Each person to present their current status with the javascript work.
-* Javascript peer review an suggestions.
+* Javascript peer review and suggestions.
+* Working with branches for JS.
 
 > Pro Tip: If you need to add something to the discussion points please let me know at the begining of the meeting.
 
