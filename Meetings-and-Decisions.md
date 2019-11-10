@@ -2,6 +2,7 @@
 
 | Next Meeting Date | Time | Discussion Points |
 | --- | --- | --- |
+| 11/13/2019 | 6:30 PM | Needing Raymond’s agreement. Review javascript progress. Code review and next meeting setup. |
 | 11/10/2019 | 6:30 PM | Review javascript progress. Code review and next meeting setup. |
 | 11/2/2019 | 6:30 PM | Review HTML and CSS for deliverable and submit deliverable, Code review for first Javascript sprint. |
 | 10/27/2019 | 3:30 PM | * Final Deadline for HTML. * Israel to suggest edits. * Bring ideas to work on CSS. How we will approach working on the CSS file as we might encounter conflicts when pushing to dev.|
@@ -9,7 +10,6 @@
 
 ## Upcoming Discussion Point(s)
 * Any discussion points to add?
-* Re-assign Israel's tasks.
 * Each person to present their current status with the javascript work.
 * Javascript peer review and suggestions. 
 
@@ -19,6 +19,8 @@
 
 | Date | Issue | Decision | Reasoning |
 | --- | --- | --- | --- |
+| 11/10/2019 | Separate scripts from html. | Every script must be called from an external js file.  | Allows for re-utilization and calling from different files. |
+| 11/10/2019 | Israel’s tasks | We need to redistribute them | Ashley will take over the calendar and the sideshow. | Balances workload. |
 | 11/02/2019 | PHP | We will not use unless told to. | Make it easy. Use javascript to load a new page in html. That page should be created using the template.|
 | 11/02/2019 | Raymond's Business Trip leaves on 11/5 - 11/7 | Raymond will be away from internet. He would like to put some effort prior to that on setting the first tab to be selected on page load for districts.html (also usable in transportation.html). He will be reaching out to Israel to aid on that. | He will be out and wants to leave a good setting for first week report. |
 | 11/02/2019 | Israel seems a little loaded. | Ashley to work on validation of contact us form. If Alvaro can get it done before then, she can make use of the javascript and potentially help Israel on the slideshow or calendar. | He can use the help. DRY |
@@ -30,4 +32,3 @@
 | 10/27/2019 | CSS | We've styled Ashley's work with the CSS that's in the repository. Raymond has agreed to style activities.html and districts.html with the existing CSS in the repository. | This facilitates the work involving with CSS. |
 | 10/23/2019 | New deliverable date for the html | We will strive to deliver the final html on 10/26/2019 despite the modification of the deliverable date to 11/02/2019. | This will allow more time to work on the CSS and for Israel to provide his edits. |
 | 10/20/2019 | New team member | Accepted | We have the documentation and it will increase our bandwidth.|
-
