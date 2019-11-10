@@ -2,7 +2,7 @@
 
 | Next Meeting Date | Time | Discussion Points |
 | --- | --- | --- |
-| 11/9/2019 | 6:30 PM | Review javascript progress. Code review and next meeting setup. |
+| 11/10/2019 | 6:30 PM | Review javascript progress. Code review and next meeting setup. |
 | 11/2/2019 | 6:30 PM | Review HTML and CSS for deliverable and submit deliverable, Code review for first Javascript sprint. |
 | 10/27/2019 | 3:30 PM | * Final Deadline for HTML. * Israel to suggest edits. * Bring ideas to work on CSS. How we will approach working on the CSS file as we might encounter conflicts when pushing to dev.|
 | 10/23/2019 | 6:30 PM | * Introductions * Answer Israel's Questions * Review work  * Discuss CSS |
