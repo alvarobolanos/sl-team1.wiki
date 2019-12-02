@@ -2,6 +2,9 @@
 
 | Next Meeting Date | Time | Discussion Points |
 | --- | --- | --- |
+| 12/07/19 | 6:30 PM | Javascript code review. Wrap up integration and agree on deliverable. |
+| 12/04/19 | 6:30 PM | Javascript code review. Start integration. |
+| 12/01/19 | 6:30 PM | Javascript code review. Next meeting setup. |
 | 11/13/2019 | 6:30 PM | Needing Raymond’s agreement. Review javascript progress. Code review and next meeting setup. |
 | 11/10/2019 | 6:30 PM | Review javascript progress. Code review and next meeting setup. |
 | 11/2/2019 | 6:30 PM | Review HTML and CSS for deliverable and submit deliverable, Code review for first Javascript sprint. |
@@ -13,12 +16,14 @@
 * Each person to present their current status with the javascript work.
 * Javascript peer review and suggestions. 
 
-> Pro Tip: If you need to add something to the discussion points please let me know at the begining of the meeting.
+> Pro Tip: If you need to add something to the discussion points please let me know at the beggining of the meeting.
 
 # Decision Log
 
 | Date | Issue | Decision | Reasoning |
 | --- | --- | --- | --- |
+| 12/1/2019 | Calendar implementation. | We will have the calendar as a low priority. We will only implement it if able and seems viable by 12/4/19 or 12/7/19 at most. | Browsers have their own implementation. Also Calendar is highly intertwined in the form's js files so it is difficult to do work separation on that.|
+| 12/1/2019 | Separate js scripts from html. | Every script must be called from an external js file.  | Allows for re-utilization and calling from different files. |
 | 11/10/2019 | Separate scripts from html. | Every script must be called from an external js file.  | Allows for re-utilization and calling from different files. |
 | 11/10/2019 | Israel’s tasks | We need to redistribute them | Ashley will take over the calendar and the sideshow. | Balances workload. |
 | 11/02/2019 | PHP | We will not use unless told to. | Make it easy. Use javascript to load a new page in html. That page should be created using the template.|
